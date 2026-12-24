@@ -1,176 +1,240 @@
-KinetiLock Terms of Use
-
-Last Updated: September 13, 2026
-
-These Terms of Use govern your use of the KinetiLock mobile application.
-
-By using KinetiLock, you agree to these Terms.
-
-Developer:
-Berkay DASTAN
-Email: dastanberkay@gmail.com
-
-1. Service
-
-KinetiLock is a privacy-focused vault application that helps users manage private notes, photos, videos, files, voice notes and other supported content locally on their devices.
-
-2. User Responsibility
-
-You are responsible for:
-
-- Protecting your passwords.
-- Maintaining the security of your device.
-- Protecting backup passwords.
-- Safely storing exported backup files.
-- Using KinetiLock in accordance with applicable law.
-
-3. Real Vault Password
-
-The Real Vault is accessible only through the Real Vault password.
-
-KinetiLock does not store your password in plaintext and the developer cannot retrieve it.
-
-If you forget your Real Vault password, your existing Real Vault content cannot be recovered through KinetiLock.
-
-KinetiLock does not provide email recovery, cloud recovery or a developer-accessible backdoor.
-
-If the password is forgotten, you may completely reset the application's local data and create a new vault.
-
-This process permanently deletes the existing local vault data and cannot be undone.
-
-4. Decoy Vault
-
-KinetiLock may provide a Decoy Vault.
-
-Under the current security model:
-
-Real password -> Real Vault
-Decoy password -> Decoy Vault
-Face ID -> Decoy Vault
-Hidden clock code -> Decoy Vault
-
-Face ID and the hidden clock code are not Real Vault recovery mechanisms.
-
-5. Hidden Clock
-
-The hidden clock code is an optional privacy feature used only to access the Decoy Vault.
-
-It does not replace the Real Vault password.
-
-6. Backups
-
-KinetiLock may support encrypted backup and restore.
-
-Backup passwords cannot be recovered by KinetiLock.
-
-If you forget a backup password, the encrypted backup may be impossible to restore.
-
-You are responsible for protecting backup files exported outside the application.
-
-7. Free Access
-
-KinetiLock may provide certain core functionality free of charge.
-
-Under the current product model, free users may create up to 10 user-created Real Vault items in total.
-
-Feature availability and limits may change in future versions in accordance with the application's App Store disclosures.
-
-8. KinetiLock Premium
-
-KinetiLock Premium may be available through:
-
-Monthly:
-An auto-renewable monthly subscription.
-
-Annual:
-An auto-renewable annual subscription.
-
-Eligible users may receive a 7-day introductory free trial with the Annual subscription.
-
-Lifetime:
-A one-time non-consumable in-app purchase.
-
-The Lifetime purchase does not create a recurring subscription.
-
-9. Subscription Renewal and Cancellation
-
-Subscriptions are managed through Apple's App Store.
-
-Auto-renewable subscriptions may renew unless cancelled through the user's Apple account settings.
-
-If an introductory free trial is not cancelled before it ends, the subscription may convert to the applicable paid subscription period.
-
-10. Restore Purchases
-
-Eligible purchases may be restored through Apple StoreKit.
-
-KinetiLock may provide a Restore Purchases option through the Paywall or Settings.
-
-11. Access After Subscription Expiration
-
-Expiration of a Premium subscription does not automatically delete existing vault content.
-
-Existing content may remain available for viewing, playback, export or deletion.
-
-Creating new Premium-only content, importing certain content or accessing advanced Premium features may require active Premium access.
-
-12. Payments and Refunds
-
-Payments are processed by Apple.
-
-KinetiLock does not directly process or store payment-card information.
-
-Refund requests are subject to Apple's applicable App Store policies.
-
-13. Security
-
-KinetiLock uses local device security and encryption technologies to protect supported content.
-
-However, no software, electronic device or security system can guarantee absolute security.
-
-Device security remains an important part of protecting vault content.
-
-14. Loss of Data
-
-To the maximum extent permitted by applicable law, the developer is not responsible for data loss caused by forgotten passwords, forgotten backup passwords, device loss, deletion of device data, operating-system failure, failure to maintain backups or similar circumstances outside the developer's reasonable control.
-
-Nothing in these Terms removes any mandatory consumer rights that cannot legally be waived.
-
-15. Prohibited Use
-
-KinetiLock may not be used to store unlawful material, facilitate criminal activity, violate the rights of others or otherwise violate applicable law.
-
-Users remain responsible for content stored within the application.
-
-16. Intellectual Property
-
-KinetiLock branding, application design and original software components may be protected by applicable intellectual-property laws.
-
-Users retain their rights to their own content.
-
-17. Changes to the Service
-
-KinetiLock may evolve over time, including changes to security, features, design and Premium offerings.
-
-Existing purchase rights remain subject to applicable Apple policies and applicable law.
-
-18. Limitation of Liability
-
-KinetiLock is not guaranteed to operate without interruption, defects or security risks.
-
-Liability may be limited to the extent permitted by applicable law.
-
-Nothing in these Terms excludes mandatory statutory consumer protections.
-
-19. Applicable Rights
-
-These Terms operate together with applicable consumer, privacy and digital-services laws.
-
-Mandatory consumer rights in the user's country remain unaffected.
-
-20. Contact
-
-Berkay DASTAN
-Email: dastanberkay@gmail.com
-Support: https://berkaydastan.github.io/KinetiLock/support.html
-Privacy Policy: https://berkaydastan.github.io/KinetiLock/
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>KinetiLock Terms of Use</title>
+    <meta name="description" content="KinetiLock Terms of Use">
+    <style>
+        :root {
+            --bg: #f5f5f7;
+            --card: #ffffff;
+            --text: #222222;
+            --secondary: #666666;
+            --border: #e7e7e7;
+            --accent: #c7a74a;
+            --soft-accent: #faf7ed;
+        }
+
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            background: var(--bg);
+            color: var(--text);
+            font-family:
+                -apple-system,
+                BlinkMacSystemFont,
+                "Segoe UI",
+                Roboto,
+                Helvetica,
+                Arial,
+                sans-serif;
+            line-height: 1.7;
+        }
+
+        .page {
+            max-width: 850px;
+            margin: 0 auto;
+            padding: 40px 20px;
+        }
+
+        .card {
+            background: var(--card);
+            padding: 48px;
+            border-radius: 20px;
+            box-shadow: 0 8px 30px rgba(0,0,0,.06);
+        }
+
+        h1 {
+            margin-top: 0;
+            font-size: 34px;
+            color: #111;
+        }
+
+        h2 {
+            margin-top: 38px;
+            border-left: 4px solid var(--accent);
+            padding-left: 14px;
+            font-size: 21px;
+            color: #111;
+        }
+
+        p {
+            margin-bottom: 16px;
+        }
+
+        a {
+            color: #8b711f;
+            text-decoration: none;
+        }
+
+        a:hover {
+            text-decoration: underline;
+        }
+
+        .box {
+            background: var(--soft-accent);
+            border: 1px solid #eee3bd;
+            border-radius: 14px;
+            padding: 22px;
+            margin: 24px 0;
+        }
+
+        .notice {
+            background: #f8f8fa;
+            border: 1px solid var(--border);
+            border-radius: 14px;
+            padding: 20px;
+            margin: 24px 0;
+        }
+
+        footer {
+            margin-top: 45px;
+            padding-top: 24px;
+            border-top: 1px solid var(--border);
+            text-align: center;
+            font-size: 14px;
+            color: #888;
+        }
+
+        @media (max-width: 650px) {
+            .page {
+                padding: 18px 12px;
+            }
+
+            .card {
+                padding: 28px 20px;
+            }
+
+            h1 {
+                font-size: 28px;
+            }
+        }
+            ul { padding-left: 22px; }
+        a { overflow-wrap: anywhere; }
+        .nav { font-size: 15px; }
+    </style>
+</head>
+<body>
+<div class="page">
+<main class="card">
+<h1>KinetiLock Terms of Use</h1>
+<p class="nav"><a href="terms.html">Türkçe</a> · <a href="privacy-en.html">Privacy Policy</a> · <a href="support.html">Support</a></p>
+<p>Last Updated: December 23, 2026</p>
+<p>These Terms of Use govern your use of the KinetiLock mobile application.</p>
+<p>By using KinetiLock, you agree to these Terms.</p>
+<p>The licence to use the app is governed by Apple's Standard End User License Agreement (<a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/">https://www.apple.com/legal/internet-services/itunes/dev/stdeula/</a>). These Terms supplement that agreement.</p>
+<p>Developer:<br>
+Berkay DASTAN<br>
+Email: <a href="mailto:dastanberkay@gmail.com">dastanberkay@gmail.com</a></p>
+<h2>1. Service</h2>
+<p>KinetiLock is a privacy-focused vault application that helps users manage private notes, photos, videos, files, voice notes and other supported content locally on their devices.</p>
+<h2>2. User Responsibility</h2>
+<p>You are responsible for:</p>
+<ul>
+<li>Protecting your passwords.</li>
+<li>Maintaining the security of your device.</li>
+<li>Protecting backup passwords.</li>
+<li>Safely storing exported backup files.</li>
+<li>Using KinetiLock in accordance with applicable law.</li>
+</ul>
+<h2>3. Real Vault Password</h2>
+<p>The Real Vault is accessible only through the Real Vault password.</p>
+<p>KinetiLock does not store your password in plaintext and the developer cannot retrieve it.</p>
+<p>If you forget your Real Vault password, your existing Real Vault content cannot be recovered through KinetiLock.</p>
+<p>KinetiLock does not provide email recovery, cloud recovery or a developer-accessible backdoor.</p>
+<p>If the password is forgotten, you may completely reset the application's local data and create a new vault.</p>
+<p>This process permanently deletes the existing local vault data and cannot be undone.</p>
+<h2>4. Decoy Vault</h2>
+<p>KinetiLock may provide a Decoy Vault.</p>
+<p>Under the current security model:</p>
+<p>Real password -&gt; Real Vault<br>
+Decoy password (optional) -&gt; Decoy Vault<br>
+Face ID -&gt; Decoy Vault<br>
+Tapping the clock in the Clock Look -&gt; Decoy Vault</p>
+<p>Face ID, the device passcode and the Clock Look are not Real Vault recovery mechanisms.</p>
+<h2>5. Clock Look</h2>
+<p>The Clock Look is an optional feature that shows only a clock on the lock screen. Tapping the clock opens the Decoy Vault; pressing and holding it opens the password field.</p>
+<p>It does not replace the Real Vault password. The hidden clock code from version 1.0 was removed in version 1.1.</p>
+<h2>6. Backups</h2>
+<p>KinetiLock may support encrypted backup and restore.</p>
+<p>Backups are protected with your Real Vault password or a separate password you choose. KinetiLock cannot recover either.</p>
+<p>If you forget the password protecting a backup, the encrypted backup may be impossible to restore.</p>
+<p>You are responsible for protecting backup files exported outside the application.</p>
+<h2>7. Free Access</h2>
+<p>KinetiLock may provide certain core functionality free of charge.</p>
+<p>Free users may add up to 50 Real Vault items in total. In version 1.0 this limit is 10 items. Up to 5 photos in total can be added to the Shared Vault for free; adding more, or adding videos, requires Premium. Opening the Shared Vault and giving permission are free.</p>
+<p>Feature availability and limits may change in future versions in accordance with the application's App Store disclosures.</p>
+<h2>8. KinetiLock Premium</h2>
+<p>KinetiLock Premium may be available through:</p>
+<p>Monthly:<br>
+An auto-renewable monthly subscription.</p>
+<p>Annual:<br>
+An auto-renewable annual subscription.</p>
+<p>Eligible users may receive a 7-day introductory free trial with the Annual subscription.</p>
+<p>Lifetime:<br>
+A one-time non-consumable in-app purchase.</p>
+<p>The Lifetime purchase does not create a recurring subscription. If you already have a running subscription, buying Lifetime does not cancel it; you need to cancel it separately in your Apple account settings.</p>
+<p>Current prices are shown in the app in your own currency before you buy.</p>
+<h2>9. Subscription Renewal and Cancellation</h2>
+<p>Subscriptions are managed through Apple's App Store.</p>
+<p>Auto-renewable subscriptions may renew unless cancelled through the user's Apple account settings.</p>
+<p>If an introductory free trial is not cancelled before it ends, the subscription may convert to the applicable paid subscription period.</p>
+<h2>10. Restore Purchases</h2>
+<p>Eligible purchases may be restored through Apple StoreKit.</p>
+<p>KinetiLock may provide a Restore Purchases option through the Paywall or Settings.</p>
+<h2>11. Access After Subscription Expiration</h2>
+<p>Expiration of a Premium subscription does not automatically delete existing vault content.</p>
+<p>Existing content may remain available for viewing, playback, export or deletion.</p>
+<p>Creating new Premium-only content, importing certain content or accessing advanced Premium features may require active Premium access.</p>
+<h2>12. Payments and Refunds</h2>
+<p>Payments are processed by Apple.</p>
+<p>KinetiLock does not directly process or store payment-card information.</p>
+<p>Refund requests are subject to Apple's applicable App Store policies.</p>
+<h2>13. Security</h2>
+<p>KinetiLock uses local device security and encryption technologies to protect supported content.</p>
+<p>However, no software, electronic device or security system can guarantee absolute security.</p>
+<p>Device security remains an important part of protecting vault content.</p>
+<h2>14. Loss of Data</h2>
+<p>To the maximum extent permitted by applicable law, the developer is not responsible for data loss caused by forgotten passwords, forgotten backup passwords, device loss, deletion of device data, turning on Self-Deleting Items, choosing to delete original photos or videos, operating-system failure, failure to maintain backups or similar circumstances outside the developer's reasonable control.</p>
+<p>Nothing in these Terms removes any mandatory consumer rights that cannot legally be waived.</p>
+<h2>15. Prohibited Use</h2>
+<p>KinetiLock may not be used to store unlawful material, facilitate criminal activity, violate the rights of others or otherwise violate applicable law.</p>
+<p>Users remain responsible for content stored within the application.</p>
+<h2>16. Intellectual Property</h2>
+<p>KinetiLock branding, application design and original software components may be protected by applicable intellectual-property laws.</p>
+<p>Users retain their rights to their own content.</p>
+<h2>17. Changes to the Service</h2>
+<p>KinetiLock may evolve over time, including changes to security, features, design and Premium offerings.</p>
+<p>Existing purchase rights remain subject to applicable Apple policies and applicable law.</p>
+<h2>18. Limitation of Liability</h2>
+<p>KinetiLock is provided as is. We do not guarantee that the app will work without interruption or errors, behave the same on every device and iOS version, never lose your content, or keep others from your content in every circumstance.</p>
+<p>Unexpected things can happen. Examples:</p>
+<ul>
+<li>Content being damaged or lost because of a software error, an iOS update, a device fault or full storage.</li>
+<li>Your phone being taken over, infected with malicious software or having its security protections broken.</li>
+<li>Your password being seen, guessed or learned from you.</li>
+<li>Someone realising that the Decoy Vault, the Clock Look or KinetiLock itself hides a vault.</li>
+<li>The screen being photographed with another device while the vault is open, or hiding in screenshots no longer working after an iOS update.</li>
+<li>A person you allow in the Shared Vault keeping the photos or sharing them with others.</li>
+<li>Two nearby phones failing to connect, or a photo not reaching the other phone.</li>
+</ul>
+<p>For these reasons, do not keep the only copy of important content in KinetiLock, and make regular backups. Use the Shared Vault only with someone you trust.</p>
+<p>Liability may be limited to the extent permitted by applicable law.</p>
+<p>Nothing in these Terms excludes mandatory statutory consumer protections.</p>
+<h2>19. Applicable Rights</h2>
+<p>These Terms operate together with applicable consumer, privacy and digital-services laws.</p>
+<p>Mandatory consumer rights in the user's country remain unaffected.</p>
+<h2>20. Contact</h2>
+<p>Berkay DASTAN<br>
+Email: <a href="mailto:dastanberkay@gmail.com">dastanberkay@gmail.com</a><br>
+Support: <a href="https://berkaydastan.github.io/KinetiLock/support.html">https://berkaydastan.github.io/KinetiLock/support.html</a><br>
+Privacy Policy: <a href="https://berkaydastan.github.io/KinetiLock/">https://berkaydastan.github.io/KinetiLock/</a></p>
+<footer>© 2026 Berkay DASTAN — KinetiLock</footer>
+</main>
+</div>
+</body>
+</html>

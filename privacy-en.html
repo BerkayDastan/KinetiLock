@@ -1,216 +1,284 @@
-KinetiLock Privacy Policy
-
-Last Updated: September 13, 2026
-
-KinetiLock is a privacy-focused vault application designed to keep private content on the user's device.
-
-This Privacy Policy explains how KinetiLock handles information and how its privacy and security features operate.
-
-Data Controller
-
-Berkay DASTAN
-Email: dastanberkay@gmail.com
-
-1. Data Collection
-
-KinetiLock does not operate a user-account server or cloud storage service for vault content.
-
-KinetiLock does not:
-
-- Upload your vault content to developer-operated servers.
-- Use advertising SDKs.
-- Use third-party analytics SDKs.
-- Track users for advertising purposes.
-- Collect location information.
-- Sell personal data.
-- Share vault content with advertising companies.
-
-Vault content is stored locally on your device.
-
-2. Vault Content
-
-KinetiLock may allow you to locally store:
-
-- Notes
-- Photos
-- Videos
-- Files and PDFs
-- Voice notes
-- Folders
-- Favorites and related local metadata
-- Local Security History
-
-Vault content is stored in encrypted form within the application's local storage.
-
-KinetiLock does not upload this content to a developer-operated server.
-
-3. Real Vault and Decoy Vault
-
-KinetiLock may provide two separate privacy areas.
-
-Real Vault:
-Accessible only through the user's Real Vault password.
-
-Decoy Vault:
-May be accessed using the Decoy password, Face ID, or the configured hidden clock code.
-
-Face ID and the hidden clock code do not unlock the Real Vault.
-
-The Real Vault and Decoy Vault are handled as separate security namespaces.
-
-4. Passwords and Password Recovery
-
-KinetiLock does not store your Real Vault password in plaintext, and the developer does not have access to your password.
-
-If you forget your Real Vault password, KinetiLock cannot recover access to the existing Real Vault content.
-
-KinetiLock does not provide:
-
-- Email password recovery.
-- Cloud password recovery.
-- Real Vault recovery through Face ID.
-- Real Vault recovery through the hidden clock.
-- A developer-accessible recovery backdoor.
-
-If the password is forgotten, you may choose to completely reset KinetiLock's local application data and create a new vault.
-
-A full reset is irreversible.
-
-5. Face ID
-
-KinetiLock may use Apple's LocalAuthentication framework for device-owner authorization and privacy features.
-
-Under KinetiLock's current privacy model, Face ID may open the Decoy Vault.
-
-KinetiLock does not receive or store your biometric data. Biometric authentication is performed by Apple on the device.
-
-6. Hidden Clock
-
-The hidden clock is an optional privacy feature.
-
-The correctly configured hidden clock code opens only the Decoy Vault.
-
-The hidden clock:
-
-- Does not unlock the Real Vault.
-- Does not reveal the Real Vault password.
-- Is not a Real Vault recovery mechanism.
-
-7. Camera, Photo Library and Microphone
-
-KinetiLock may request system permissions only when the related feature is used.
-
-Camera:
-For capturing photos or videos inside the app.
-
-Photo Library:
-For importing photos and videos selected by the user.
-
-Microphone:
-For recording voice notes or video.
-
-Face ID:
-For local biometric authorization.
-
-Content accessed through these permissions is not uploaded to developer-operated servers.
-
-8. Share Extension
-
-KinetiLock may provide an iOS Share Extension for importing supported content from the system share sheet.
-
-Shared content is staged securely on the device before being imported.
-
-The Share Extension is not given the Real Vault password or Real Vault encryption key.
-
-9. Security History
-
-KinetiLock may record limited security-related events locally on the device.
-
-Security History is not sent to KinetiLock servers.
-
-Passwords, encryption keys and the actual hidden clock code are not stored in Security History.
-
-10. Encrypted Backup and Restore
-
-KinetiLock may allow users to create encrypted backup files.
-
-Backups are protected with a separate password selected by the user.
-
-The backup password:
-
-- Is not known by KinetiLock.
-- Cannot be recovered by the developer.
-- Is required to restore the encrypted backup.
-
-If the backup password is forgotten, the encrypted backup cannot be restored.
-
-Backup files exported outside the KinetiLock application sandbox are under the user's control and responsibility.
-
-11. Temporary Files
-
-Certain media playback, preview and system integration features may temporarily require decrypted files on the device.
-
-Such files are stored in temporary locations, protected using appropriate iOS file-protection mechanisms and removed through the application's cleanup procedures.
-
-12. Apple StoreKit and Purchases
-
-KinetiLock Premium purchases are processed through Apple's App Store and StoreKit.
-
-KinetiLock does not directly receive or store your payment-card information.
-
-Apple may process purchase-related information under Apple's own privacy policies.
-
-13. Free and Premium Access
-
-KinetiLock may provide limited free access to Real Vault functionality.
-
-The current free tier allows up to 10 user-created Real Vault items in total.
-
-Premium purchase options may include:
-
-- Monthly subscription
-- Annual subscription
-- One-time Lifetime purchase
-
-Expiration of a Premium subscription does not automatically delete existing vault content.
-
-Creation of new Premium-only content or use of certain advanced features may require active Premium access.
-
-14. Tracking and Advertising
-
-KinetiLock does not:
-
-- Track users under Apple's App Tracking Transparency framework.
-- Use third-party advertising networks.
-- Build advertising profiles.
-- Sell personal information for advertising purposes.
-
-15. Children's Privacy
-
-KinetiLock is not designed to knowingly collect personal information from children.
-
-Use of the app should follow the App Store age rating and applicable local law.
-
-16. Data Deletion
-
-Using KinetiLock's full reset feature may delete the application's locally stored vault data, encryption keys, settings and Security History.
-
-Backup files previously exported by the user outside the application's sandbox are not automatically deleted.
-
-17. Data Protection Rights
-
-Where applicable, users may contact the developer regarding rights available under applicable data-protection laws, including the GDPR and Turkish data-protection law.
-
-KinetiLock's core vault architecture operates locally and does not transmit vault content to the developer.
-
-18. Changes to this Policy
-
-This Privacy Policy may be updated as the application, applicable laws or security practices evolve.
-
-The latest version will be published on this page.
-
-19. Contact
-
-Berkay DASTAN
-Email: dastanberkay@gmail.com
-Support: https://berkaydastan.github.io/KinetiLock/support.html
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>KinetiLock Privacy Policy</title>
+    <meta name="description" content="KinetiLock Privacy Policy">
+    <style>
+        :root {
+            --bg: #f5f5f7;
+            --card: #ffffff;
+            --text: #222222;
+            --secondary: #666666;
+            --border: #e7e7e7;
+            --accent: #c7a74a;
+            --soft-accent: #faf7ed;
+        }
+
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            background: var(--bg);
+            color: var(--text);
+            font-family:
+                -apple-system,
+                BlinkMacSystemFont,
+                "Segoe UI",
+                Roboto,
+                Helvetica,
+                Arial,
+                sans-serif;
+            line-height: 1.7;
+        }
+
+        .page {
+            max-width: 850px;
+            margin: 0 auto;
+            padding: 40px 20px;
+        }
+
+        .card {
+            background: var(--card);
+            padding: 48px;
+            border-radius: 20px;
+            box-shadow: 0 8px 30px rgba(0,0,0,.06);
+        }
+
+        h1 {
+            margin-top: 0;
+            font-size: 34px;
+            color: #111;
+        }
+
+        h2 {
+            margin-top: 38px;
+            border-left: 4px solid var(--accent);
+            padding-left: 14px;
+            font-size: 21px;
+            color: #111;
+        }
+
+        p {
+            margin-bottom: 16px;
+        }
+
+        a {
+            color: #8b711f;
+            text-decoration: none;
+        }
+
+        a:hover {
+            text-decoration: underline;
+        }
+
+        .box {
+            background: var(--soft-accent);
+            border: 1px solid #eee3bd;
+            border-radius: 14px;
+            padding: 22px;
+            margin: 24px 0;
+        }
+
+        .notice {
+            background: #f8f8fa;
+            border: 1px solid var(--border);
+            border-radius: 14px;
+            padding: 20px;
+            margin: 24px 0;
+        }
+
+        footer {
+            margin-top: 45px;
+            padding-top: 24px;
+            border-top: 1px solid var(--border);
+            text-align: center;
+            font-size: 14px;
+            color: #888;
+        }
+
+        @media (max-width: 650px) {
+            .page {
+                padding: 18px 12px;
+            }
+
+            .card {
+                padding: 28px 20px;
+            }
+
+            h1 {
+                font-size: 28px;
+            }
+        }
+            ul { padding-left: 22px; }
+        a { overflow-wrap: anywhere; }
+        .nav { font-size: 15px; }
+    </style>
+</head>
+<body>
+<div class="page">
+<main class="card">
+<h1>KinetiLock Privacy Policy</h1>
+<p class="nav"><a href="index.html">Türkçe</a> · <a href="terms-en.html">Terms of Use</a> · <a href="support.html">Support</a></p>
+<p>Last Updated: December 23, 2026</p>
+<p>KinetiLock is a privacy-focused vault application designed to keep private content on the user's device.</p>
+<p>This Privacy Policy explains how KinetiLock handles information and how its privacy and security features operate.</p>
+<h2>In Short</h2>
+<ul>
+<li>Nothing you put in your vault reaches the developer. There is no account and no server.</li>
+<li>There are no ads and no tracking.</li>
+<li>The developer does not know your Real Vault password and cannot recover it.</li>
+<li>Only you create backups, and you decide where they are kept.</li>
+</ul>
+<h2>Data Controller</h2>
+<p>Berkay DASTAN<br>
+Email: <a href="mailto:dastanberkay@gmail.com">dastanberkay@gmail.com</a></p>
+<h2>1. Data Collection</h2>
+<p>KinetiLock does not operate a user-account server or cloud storage service for vault content.</p>
+<p>KinetiLock does not:</p>
+<ul>
+<li>Upload your vault content to developer-operated servers.</li>
+<li>Use advertising SDKs.</li>
+<li>Use third-party analytics SDKs.</li>
+<li>Track users for advertising purposes.</li>
+<li>Collect location information.</li>
+<li>Sell personal data.</li>
+<li>Share vault content with advertising companies.</li>
+</ul>
+<p>Vault content is stored locally on your device.</p>
+<h2>2. Vault Content</h2>
+<p>KinetiLock may allow you to locally store:</p>
+<ul>
+<li>Notes</li>
+<li>Photos</li>
+<li>Videos</li>
+<li>Files and PDFs</li>
+<li>Voice notes</li>
+<li>Folders</li>
+<li>Favorites and related local metadata</li>
+<li>Local Security History</li>
+</ul>
+<p>Vault content is stored in encrypted form within the application's local storage.</p>
+<p>KinetiLock does not upload this content to a developer-operated server.</p>
+<h2>3. Real Vault and Decoy Vault</h2>
+<p>KinetiLock may provide two separate privacy areas.</p>
+<p>Real Vault:<br>
+Accessible only through the user's Real Vault password.</p>
+<p>Decoy Vault:<br>
+Opens with your Decoy password, if you have set one, or with Face ID. When the Clock Look is on, tapping the clock asks for Face ID; if Face ID is unavailable, your device passcode may be requested. If your device has no passcode at all, the Decoy Vault opens without verification.</p>
+<p>Face ID, the device passcode and the Clock Look do not unlock the Real Vault.</p>
+<p>The Real Vault and Decoy Vault are handled as separate security namespaces.</p>
+<p>Shared Vault (optional):<br>
+A separate area for photos and videos you share with one person you choose. During setup, one phone scans the code on the other phone's screen once. Each phone creates and keeps its own key; that key is never sent to the other phone or to the developer. Opening them requires permission from the other phone every time.</p>
+<p>When the two phones are near each other, they connect directly over Bluetooth and Wi-Fi, and photos and videos you add move to the other phone in encrypted form by themselves. iOS asks for Local Network permission for this. You can also send locked items as an encrypted file through AirDrop or iOS sharing. No server is used for this transfer.</p>
+<p>A person you allow can see the photos and videos while the vault is open. If you allow only viewing, items are hidden in screenshots and, if the phones are connected, the other phone is told that a screenshot was taken; this notice is not sent to the developer. If you also allow exporting, they can save them outside the vault and take screenshots. Hiding in screenshots is not a guarantee and does not stop the screen being photographed with another device. If either of you deletes the shared vault, the locked items on the other phone can't be opened either. Exported copies and screenshots taken earlier are not affected. If the person who deleted it restores an older backup containing their key, the vault can again be opened only with permission from both of you.</p>
+<p>Your encrypted backup includes only your own shared vault key, not the shared photos and videos.</p>
+<h2>4. Passwords and Password Recovery</h2>
+<p>KinetiLock does not store your Real Vault password in plaintext, and the developer does not have access to your password.</p>
+<p>If you forget your Real Vault password, KinetiLock cannot recover access to the existing Real Vault content.</p>
+<p>KinetiLock does not provide:</p>
+<ul>
+<li>Email password recovery.</li>
+<li>Cloud password recovery.</li>
+<li>Real Vault recovery through Face ID.</li>
+<li>Real Vault recovery through the Clock Look.</li>
+<li>A developer-accessible recovery backdoor.</li>
+</ul>
+<p>If the password is forgotten, you may choose to completely reset KinetiLock's local application data and create a new vault.</p>
+<p>A full reset is irreversible.</p>
+<h2>5. Face ID</h2>
+<p>KinetiLock may use Apple's LocalAuthentication framework for device-owner authorization and privacy features.</p>
+<p>Under KinetiLock's current privacy model, Face ID may open the Decoy Vault.</p>
+<p>KinetiLock does not receive or store your biometric data or your device passcode. Authentication is performed by Apple on the device.</p>
+<h2>6. Clock Look</h2>
+<p>The Clock Look is optional. When it is on, the lock screen shows only a running clock.</p>
+<ul>
+<li>Tapping the clock opens the Decoy Vault.</li>
+<li>Pressing and holding the clock opens the password field. The Real Vault still opens only with the Real Vault password.</li>
+<li>The Clock Look does not reveal any password and is not a recovery mechanism.</li>
+</ul>
+<p>The hidden clock code from version 1.0 was removed in version 1.1. If you still use version 1.0, that code opens only the Decoy Vault.</p>
+<h2>7. Camera, Photo Library and Microphone</h2>
+<p>KinetiLock may request system permissions only when the related feature is used.</p>
+<p>Camera:<br>
+For capturing photos or videos inside the app and scanning Shared Vault codes.</p>
+<p>Photo Library:<br>
+For importing the photos and videos you select, saving the items you choose to export and, if you ask for it, deleting the originals of imported items from your library. Originals are deleted only at your request, and iOS asks you to confirm.</p>
+<p>Microphone:<br>
+For recording voice notes or video.</p>
+<p>Face ID:<br>
+For local biometric authorization.</p>
+<p>Content accessed through these permissions is not uploaded to developer-operated servers.</p>
+<h2>8. Share Extension</h2>
+<p>KinetiLock may provide an iOS Share Extension for importing supported content from the system share sheet.</p>
+<p>Shared content is staged securely on the device before being imported.</p>
+<p>The Share Extension is not given the Real Vault password or Real Vault encryption key.</p>
+<h2>9. Security History</h2>
+<p>KinetiLock may record limited security-related events locally on the device.</p>
+<p>Security History is not sent to KinetiLock servers.</p>
+<p>Passwords, encryption keys and vault content are not stored in Security History.</p>
+<h2>10. Encrypted Backup and Restore</h2>
+<p>KinetiLock may allow users to create encrypted backup files.</p>
+<p>Backups are protected with your Real Vault password or, if you prefer, a separate password you choose. The Decoy password is never used for backups. If you later change your Real Vault password, older backups still open with the password used when they were created.</p>
+<p>The password protecting a backup:</p>
+<ul>
+<li>Is not known by KinetiLock.</li>
+<li>Cannot be recovered by the developer.</li>
+<li>Is required to restore the encrypted backup.</li>
+</ul>
+<p>If the backup password is forgotten, the encrypted backup cannot be restored.</p>
+<p>Backup files exported outside the KinetiLock application sandbox are under the user's control and responsibility.</p>
+<h2>11. Temporary Files</h2>
+<p>Certain media playback, preview and system integration features may temporarily require decrypted files on the device.</p>
+<p>Such files are stored in temporary locations, protected using appropriate iOS file-protection mechanisms and removed through the application's cleanup procedures.</p>
+<h2>12. Apple StoreKit and Purchases</h2>
+<p>KinetiLock Premium purchases are processed through Apple's App Store and StoreKit.</p>
+<p>KinetiLock does not directly receive or store your payment-card information.</p>
+<p>Apple may process purchase-related information under Apple's own privacy policies.</p>
+<h2>13. Free and Premium Access</h2>
+<p>KinetiLock may provide limited free access to Real Vault functionality.</p>
+<p>The free tier allows up to 50 Real Vault items in total. In version 1.0 this limit is 10 items. Up to 5 photos in total can be added to the Shared Vault for free.</p>
+<p>Premium purchase options may include:</p>
+<ul>
+<li>Monthly subscription</li>
+<li>Annual subscription</li>
+<li>One-time Lifetime purchase</li>
+</ul>
+<p>Expiration of a Premium subscription does not automatically delete existing vault content.</p>
+<p>Creation of new Premium-only content or use of certain advanced features may require active Premium access.</p>
+<h2>14. Tracking and Advertising</h2>
+<p>KinetiLock does not:</p>
+<ul>
+<li>Track users under Apple's App Tracking Transparency framework.</li>
+<li>Use third-party advertising networks.</li>
+<li>Build advertising profiles.</li>
+<li>Sell personal information for advertising purposes.</li>
+</ul>
+<h2>15. Children's Privacy</h2>
+<p>KinetiLock is not designed to knowingly collect personal information from children.</p>
+<p>Use of the app should follow the App Store age rating and applicable local law.</p>
+<h2>16. Retention and Data Deletion</h2>
+<p>Vault content stays on your device until you delete it.</p>
+<p>If you turn on Self-Deleting Items, vault items you add from then on are permanently deleted after the period you choose (24 hours, 7 days or 30 days). Items added earlier are not affected.</p>
+<p>Using KinetiLock's full reset feature may delete the application's locally stored vault data, encryption keys, settings and Security History.</p>
+<p>Backup files previously exported by the user outside the application's sandbox are not automatically deleted.</p>
+<h2>17. Data Protection Rights</h2>
+<p>The app does not ask for or collect your email address. If you choose to email us, your address and message are used only to reply to you. You can ask us to delete the correspondence at any time.</p>
+<p>This page is hosted on GitHub Pages. When you open it, GitHub may process technical connection data such as your IP address under its own privacy policy. Your vault content is not part of that connection.</p>
+<p>Where applicable, users may contact the developer regarding rights available under applicable data-protection laws, including the GDPR and the Turkish Personal Data Protection Law No. 6698 (KVKK).</p>
+<p>KinetiLock's core vault architecture operates locally and does not transmit vault content to the developer.</p>
+<h2>18. Changes to this Policy</h2>
+<p>This Privacy Policy may be updated as the application, applicable laws or security practices evolve.</p>
+<p>The latest version will be published on this page.</p>
+<h2>19. Contact</h2>
+<p>Berkay DASTAN<br>
+Email: <a href="mailto:dastanberkay@gmail.com">dastanberkay@gmail.com</a><br>
+Support: <a href="https://berkaydastan.github.io/KinetiLock/support.html">https://berkaydastan.github.io/KinetiLock/support.html</a></p>
+<footer>© 2026 Berkay DASTAN — KinetiLock</footer>
+</main>
+</div>
+</body>
+</html>

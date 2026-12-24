@@ -1,215 +1,283 @@
-KinetiLock Gizlilik Politikası
-
-Son Güncelleme: 13 Eylül 2026
-
-KinetiLock, kullanıcı gizliliğini temel tasarım ilkesi olarak benimseyen, cihaz üzerinde çalışan özel kasa uygulamasıdır.
-
-Bu Gizlilik Politikası; KinetiLock uygulamasının hangi verileri işlediğini, bu verilerin nasıl korunduğunu ve kullanıcıların hangi haklara sahip olduğunu açıklar.
-
-Veri Sorumlusu
-
-Berkay DASTAN
-E-posta: dastanberkay@gmail.com
-
-1. Veri Toplama
-
-KinetiLock tarafından işletilen bir kullanıcı hesabı, sunucu veya bulut altyapısı bulunmaz.
-
-KinetiLock:
-
-- Kişisel verilerinizi kendi sunucularına göndermez.
-- Reklam veya analiz SDK'sı kullanmaz.
-- Kullanıcı davranışlarını takip etmez.
-- Konum bilgisi toplamaz.
-- Reklam amacıyla profil oluşturmaz.
-- Verilerinizi üçüncü taraf reklam şirketleriyle paylaşmaz veya satmaz.
-
-Kasa içeriği cihazınızda yerel olarak saklanır.
-
-2. Kasa İçeriği
-
-KinetiLock aşağıdaki içerikleri cihazınızda saklamanıza olanak sağlayabilir:
-
-- Notlar
-- Fotoğraflar
-- Videolar
-- Dosyalar ve PDF'ler
-- Sesli notlar
-- Klasörler
-- Favoriler ve ilgili yerel metadata
-- Yerel Güvenlik Geçmişi
-
-Kasa içeriği uygulamanın yerel depolama alanında şifreli şekilde saklanır.
-
-KinetiLock bu içerikleri bir geliştirici sunucusuna yüklemez.
-
-3. Gerçek Kasa ve Sahte Kasa
-
-KinetiLock iki ayrı gizlilik alanı sunabilir:
-
-Gerçek Kasa:
-Yalnızca kullanıcının Gerçek Kasa şifresiyle açılır.
-
-Sahte Kasa (Decoy):
-Sahte kasa şifresi, Face ID ve yapılandırılmış gizli saat kodu Sahte Kasa'yı açabilir.
-
-Face ID ve gizli saat kodu Gerçek Kasa'yı açmaz.
-
-Gerçek Kasa ve Sahte Kasa ayrı güvenlik alanları olarak işlenir.
-
-4. Şifreler ve Şifre Kurtarma
-
-KinetiLock Gerçek Kasa şifrenizi düz metin olarak saklamaz ve geliştiricinin şifrenize erişimi yoktur.
-
-Gerçek Kasa şifrenizi unutmanız durumunda mevcut Gerçek Kasa içeriğiniz uygulama tarafından kurtarılamaz.
-
-KinetiLock:
-
-- E-posta ile şifre kurtarma sunmaz.
-- Bulut tabanlı şifre kurtarma sunmaz.
-- Face ID ile Gerçek Kasa kurtarma sunmaz.
-- Gizli saat koduyla Gerçek Kasa kurtarma sunmaz.
-- Geliştirici tarafından kullanılabilecek gizli bir arka kapı içermez.
-
-Şifre unutulduğunda kullanıcı, isterse KinetiLock'un cihaz üzerindeki yerel verilerini tamamen sıfırlayıp yeni bir kasa oluşturabilir.
-
-Tam sıfırlama geri alınamaz.
-
-5. Face ID
-
-KinetiLock, cihaz sahibi doğrulaması ve gizlilik özellikleri için Apple'ın LocalAuthentication altyapısını kullanabilir.
-
-KinetiLock'un mevcut gizlilik modelinde Face ID, Sahte Kasa erişimi için kullanılabilir.
-
-Face ID biyometrik verileri KinetiLock tarafından okunmaz veya saklanmaz. Biyometrik doğrulama Apple tarafından cihaz üzerinde gerçekleştirilir.
-
-6. Gizli Saat
-
-Gizli saat özelliği isteğe bağlı bir gizlilik mekanizmasıdır.
-
-Doğru yapılandırılmış gizli saat kodu yalnızca Sahte Kasa'yı açar.
-
-Gizli saat:
-
-- Gerçek Kasa'yı açmaz.
-- Gerçek Kasa şifresini göstermez.
-- Gerçek Kasa için kurtarma yöntemi değildir.
-
-7. Kamera, Fotoğraflar ve Mikrofon
-
-KinetiLock aşağıdaki sistem izinlerini yalnızca ilgili özelliği kullandığınızda talep edebilir:
-
-Kamera:
-Uygulama içinden fotoğraf veya video oluşturmak için.
-
-Fotoğraf Kitaplığı:
-Kullanıcının seçtiği fotoğraf ve videoları kasaya aktarmak için.
-
-Mikrofon:
-Sesli not veya video kaydı için.
-
-Face ID:
-Yerel biyometrik doğrulama için.
-
-Bu izinlerle erişilen içerik geliştiricinin sunucularına gönderilmez.
-
-8. Share Extension
-
-KinetiLock, iOS paylaşım menüsünden desteklenen içerikleri uygulamaya aktarmanızı sağlayan bir Share Extension içerebilir.
-
-Paylaşılan içerik cihaz üzerinde güvenli bir geçici alana alınır ve KinetiLock tarafından işlenir.
-
-Share Extension'a Gerçek Kasa şifresi veya Gerçek Kasa şifreleme anahtarı verilmez.
-
-9. Güvenlik Geçmişi
-
-KinetiLock bazı güvenlikle ilgili olayları cihaz üzerinde yerel olarak kaydedebilir.
-
-Bu geçmiş yalnızca uygulamanın yerel kullanımına yöneliktir ve KinetiLock sunucularına gönderilmez.
-
-Gizli şifreler, şifreleme anahtarları veya gizli saat kodunun gerçek değeri Güvenlik Geçmişi'ne kaydedilmez.
-
-10. Şifreli Yedekleme ve Geri Yükleme
-
-KinetiLock, kullanıcı tarafından oluşturulan şifreli yedek dosyalarını destekleyebilir.
-
-Yedekler kullanıcı tarafından belirlenen ayrı bir yedek parolasıyla korunur.
-
-Yedek parolası:
-
-- KinetiLock tarafından bilinmez.
-- Geliştirici tarafından kurtarılamaz.
-- Unutulursa şifreli yedek geri yüklenemez.
-
-Kullanıcının uygulama dışına aktardığı yedek dosyalarının saklanması ve korunması kullanıcının sorumluluğundadır.
-
-11. Geçici Dosyalar
-
-Bazı medya önizleme, ses oynatma, video oynatma veya sistem önizleme işlemleri sırasında cihaz üzerinde geçici dosyalar oluşturulabilir.
-
-Bu dosyalar geçici dizinlerde tutulur, uygun iOS dosya koruması uygulanır ve kullanım sonrasında temizlenir.
-
-12. Apple StoreKit ve Satın Almalar
-
-KinetiLock Premium satın almaları Apple App Store ve StoreKit üzerinden gerçekleştirilir.
-
-KinetiLock geliştiricisi ödeme kartı bilgilerinizi doğrudan almaz veya saklamaz.
-
-Satın alma ve abonelik işlemlerinde Apple kendi gizlilik politikaları kapsamında bazı bilgileri işleyebilir.
-
-13. Ücretsiz ve Premium Kullanım
-
-KinetiLock ücretsiz kullanım kapsamında sınırlı sayıda Gerçek Kasa öğesi oluşturulmasına izin verebilir.
-
-Mevcut sürümde ücretsiz kullanım limiti toplam 10 kullanıcı tarafından oluşturulan Gerçek Kasa öğesidir.
-
-Premium seçenekleri aşağıdakileri içerebilir:
-
-- Aylık abonelik
-- Yıllık abonelik
-- Tek seferlik Ömür Boyu satın alma
-
-Premium aboneliğin sona ermesi mevcut kullanıcı içeriğini otomatik olarak silmez.
-
-Premium'a özel yeni içerik oluşturma veya belirli gelişmiş özellikler aboneliğin durumuna göre sınırlandırılabilir.
-
-14. Takip ve Reklam
-
-KinetiLock:
-
-- App Tracking Transparency kapsamında kullanıcı takibi yapmaz.
-- Üçüncü taraf reklam ağı kullanmaz.
-- Reklam kimliği üzerinden kullanıcı profili oluşturmaz.
-- Kişisel verilerinizi reklam amacıyla satmaz.
-
-15. Çocukların Gizliliği
-
-KinetiLock bilinçli olarak çocuklardan kişisel veri toplamak üzere tasarlanmamıştır.
-
-Uygulamanın kullanımında App Store'da belirtilen yaş derecelendirmesi ve yerel mevzuat dikkate alınmalıdır.
-
-16. Veri Silme
-
-KinetiLock'un Tam Sıfırlama özelliği kullanıldığında uygulamanın kendi sandbox alanındaki yerel kasa verileri, ilgili anahtarlar, uygulama ayarları ve güvenlik geçmişi silinebilir.
-
-Kullanıcının daha önce uygulama dışına aktardığı yedek dosyalar otomatik olarak silinmez.
-
-17. KVKK ve GDPR
-
-KinetiLock'un temel kasa özellikleri cihaz üzerinde çalışır ve geliştiriciye kasa içeriği aktarılmaz.
-
-Geçerli olduğu ölçüde kullanıcılar 6698 sayılı Kişisel Verilerin Korunması Kanunu ve Avrupa Birliği Genel Veri Koruma Tüzüğü kapsamındaki haklarıyla ilgili olarak geliştiriciyle iletişime geçebilir.
-
-18. Değişiklikler
-
-Bu Gizlilik Politikası uygulamanın özellikleri veya hukuki gereklilikler değiştiğinde güncellenebilir.
-
-Güncel sürüm bu sayfada yayımlanır.
-
-19. İletişim
-
-Gizlilik veya KinetiLock hakkında sorularınız için:
-
-Berkay DASTAN
-E-posta: dastanberkay@gmail.com
-Destek: https://berkaydastan.github.io/KinetiLock/support.html
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>KinetiLock Gizlilik Politikası</title>
+    <meta name="description" content="KinetiLock Gizlilik Politikası">
+    <style>
+        :root {
+            --bg: #f5f5f7;
+            --card: #ffffff;
+            --text: #222222;
+            --secondary: #666666;
+            --border: #e7e7e7;
+            --accent: #c7a74a;
+            --soft-accent: #faf7ed;
+        }
+
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            background: var(--bg);
+            color: var(--text);
+            font-family:
+                -apple-system,
+                BlinkMacSystemFont,
+                "Segoe UI",
+                Roboto,
+                Helvetica,
+                Arial,
+                sans-serif;
+            line-height: 1.7;
+        }
+
+        .page {
+            max-width: 850px;
+            margin: 0 auto;
+            padding: 40px 20px;
+        }
+
+        .card {
+            background: var(--card);
+            padding: 48px;
+            border-radius: 20px;
+            box-shadow: 0 8px 30px rgba(0,0,0,.06);
+        }
+
+        h1 {
+            margin-top: 0;
+            font-size: 34px;
+            color: #111;
+        }
+
+        h2 {
+            margin-top: 38px;
+            border-left: 4px solid var(--accent);
+            padding-left: 14px;
+            font-size: 21px;
+            color: #111;
+        }
+
+        p {
+            margin-bottom: 16px;
+        }
+
+        a {
+            color: #8b711f;
+            text-decoration: none;
+        }
+
+        a:hover {
+            text-decoration: underline;
+        }
+
+        .box {
+            background: var(--soft-accent);
+            border: 1px solid #eee3bd;
+            border-radius: 14px;
+            padding: 22px;
+            margin: 24px 0;
+        }
+
+        .notice {
+            background: #f8f8fa;
+            border: 1px solid var(--border);
+            border-radius: 14px;
+            padding: 20px;
+            margin: 24px 0;
+        }
+
+        footer {
+            margin-top: 45px;
+            padding-top: 24px;
+            border-top: 1px solid var(--border);
+            text-align: center;
+            font-size: 14px;
+            color: #888;
+        }
+
+        @media (max-width: 650px) {
+            .page {
+                padding: 18px 12px;
+            }
+
+            .card {
+                padding: 28px 20px;
+            }
+
+            h1 {
+                font-size: 28px;
+            }
+        }
+            ul { padding-left: 22px; }
+        a { overflow-wrap: anywhere; }
+        .nav { font-size: 15px; }
+    </style>
+</head>
+<body>
+<div class="page">
+<main class="card">
+<h1>KinetiLock Gizlilik Politikası</h1>
+<p class="nav"><a href="privacy-en.html">English</a> · <a href="terms.html">Kullanım Koşulları</a> · <a href="support.html">Destek</a></p>
+<p>Son Güncelleme: 23 Aralık 2026</p>
+<p>KinetiLock, kullanıcı gizliliğini temel tasarım ilkesi olarak benimseyen, cihaz üzerinde çalışan özel kasa uygulamasıdır.</p>
+<p>Bu Gizlilik Politikası; KinetiLock uygulamasının hangi verileri işlediğini, bu verilerin nasıl korunduğunu ve kullanıcıların hangi haklara sahip olduğunu açıklar.</p>
+<h2>Kısaca</h2>
+<ul>
+<li>Kasanıza koyduğunuz hiçbir şey geliştiriciye gelmez. Hesap yoktur, sunucu yoktur.</li>
+<li>Reklam yoktur, takip yoktur.</li>
+<li>Gerçek Kasa şifrenizi geliştirici bilmez ve unutursanız kurtaramaz.</li>
+<li>Yedeğinizi yalnızca siz alırsınız ve nerede duracağına siz karar verirsiniz.</li>
+</ul>
+<h2>Veri Sorumlusu</h2>
+<p>Berkay DASTAN<br>
+E-posta: <a href="mailto:dastanberkay@gmail.com">dastanberkay@gmail.com</a></p>
+<h2>1. Veri Toplama</h2>
+<p>KinetiLock tarafından işletilen bir kullanıcı hesabı, sunucu veya bulut altyapısı bulunmaz.</p>
+<p>KinetiLock:</p>
+<ul>
+<li>Kişisel verilerinizi kendi sunucularına göndermez.</li>
+<li>Reklam veya analiz SDK'sı kullanmaz.</li>
+<li>Kullanıcı davranışlarını takip etmez.</li>
+<li>Konum bilgisi toplamaz.</li>
+<li>Reklam amacıyla profil oluşturmaz.</li>
+<li>Verilerinizi üçüncü taraf reklam şirketleriyle paylaşmaz veya satmaz.</li>
+</ul>
+<p>Kasa içeriği cihazınızda yerel olarak saklanır.</p>
+<h2>2. Kasa İçeriği</h2>
+<p>KinetiLock aşağıdaki içerikleri cihazınızda saklamanıza olanak sağlayabilir:</p>
+<ul>
+<li>Notlar</li>
+<li>Fotoğraflar</li>
+<li>Videolar</li>
+<li>Dosyalar ve PDF'ler</li>
+<li>Sesli notlar</li>
+<li>Klasörler</li>
+<li>Favoriler ve ilgili yerel metadata</li>
+<li>Yerel Güvenlik Geçmişi</li>
+</ul>
+<p>Kasa içeriği uygulamanın yerel depolama alanında şifreli şekilde saklanır.</p>
+<p>KinetiLock bu içerikleri bir geliştirici sunucusuna yüklemez.</p>
+<h2>3. Gerçek Kasa ve Sahte Kasa</h2>
+<p>KinetiLock iki ayrı gizlilik alanı sunabilir:</p>
+<p>Gerçek Kasa:<br>
+Yalnızca kullanıcının Gerçek Kasa şifresiyle açılır.</p>
+<p>Sahte Kasa (Decoy):<br>
+Belirlediyseniz sahte şifreniz veya Face ID ile açılır. Saat Görünümü açıksa saate dokunduğunuzda Face ID istenir; Face ID kullanılamazsa cihazınızın kilit şifresi istenebilir. Cihazınızda kilit şifresi hiç yoksa Sahte Kasa doğrulama istenmeden açılır.</p>
+<p>Face ID, cihazın kilit şifresi ve Saat Görünümü Gerçek Kasa'yı açmaz.</p>
+<p>Gerçek Kasa ve Sahte Kasa ayrı güvenlik alanları olarak işlenir.</p>
+<p>Ortak Kasa (isteğe bağlı):<br>
+Sizinle seçtiğiniz bir kişinin fotoğraf ve videoları için ayrı bir alandır. Kurulumda telefonlardan biri diğerinin ekranındaki kodu bir kez okutur. Her telefon kendi anahtarını üretir ve saklar; bu anahtar diğer telefona veya geliştiriciye gönderilmez. Bunları açmak için her seferinde diğer telefonun izni gerekir.</p>
+<p>İki telefon yakındayken Bluetooth ve Wi-Fi üzerinden doğrudan birbirine bağlanır ve eklediğiniz fotoğraf ve videolar diğer telefona şifreli olarak kendiliğinden geçer. Bunun için iOS sizden Yerel Ağ izni ister. İsterseniz kilitli öğeleri AirDrop veya iOS paylaşımıyla şifreli dosya olarak da gönderebilirsiniz. Bu aktarımda sunucu kullanılmaz.</p>
+<p>İzin verdiğiniz kişi, kasa açıkken fotoğraf ve videoları görebilir. Yalnızca görme izni verdiyseniz içerik ekran görüntüsünde gizlenir ve telefonlar bağlıysa diğer telefona ekran görüntüsü alındığı bildirilir; bu bildirim geliştiriciye gönderilmez. Dışa aktarmaya izin verdiyseniz bunları kasanın dışına da kaydedebilir ve ekran görüntüsü alabilir. Ekran görüntüsünde gizleme kesin garanti değildir ve ekranın başka bir cihazla çekilmesini engellemez. Biriniz ortak kasayı silerse diğer telefondaki kilitli öğeler de açılamaz. Daha önce dışa aktarılan kopyalar ve ekran görüntüleri bundan etkilenmez. Silen kişi, anahtarını içeren eski bir yedeği geri yüklerse kasa yine yalnızca ikinizin izniyle açılabilir.</p>
+<p>Şifreli yedeğinize yalnızca sizin ortak kasa anahtarınız girer, ortak fotoğraf ve videolar girmez.</p>
+<h2>4. Şifreler ve Şifre Kurtarma</h2>
+<p>KinetiLock Gerçek Kasa şifrenizi düz metin olarak saklamaz ve geliştiricinin şifrenize erişimi yoktur.</p>
+<p>Gerçek Kasa şifrenizi unutmanız durumunda mevcut Gerçek Kasa içeriğiniz uygulama tarafından kurtarılamaz.</p>
+<p>KinetiLock:</p>
+<ul>
+<li>E-posta ile şifre kurtarma sunmaz.</li>
+<li>Bulut tabanlı şifre kurtarma sunmaz.</li>
+<li>Face ID ile Gerçek Kasa kurtarma sunmaz.</li>
+<li>Saat Görünümü ile Gerçek Kasa kurtarma sunmaz.</li>
+<li>Geliştirici tarafından kullanılabilecek gizli bir arka kapı içermez.</li>
+</ul>
+<p>Şifre unutulduğunda kullanıcı, isterse KinetiLock'un cihaz üzerindeki yerel verilerini tamamen sıfırlayıp yeni bir kasa oluşturabilir.</p>
+<p>Tam sıfırlama geri alınamaz.</p>
+<h2>5. Face ID</h2>
+<p>KinetiLock, cihaz sahibi doğrulaması ve gizlilik özellikleri için Apple'ın LocalAuthentication altyapısını kullanabilir.</p>
+<p>KinetiLock'un mevcut gizlilik modelinde Face ID, Sahte Kasa erişimi için kullanılabilir.</p>
+<p>Face ID biyometrik verileri ve cihazınızın kilit şifresi KinetiLock tarafından okunmaz veya saklanmaz. Doğrulama Apple tarafından cihaz üzerinde gerçekleştirilir.</p>
+<h2>6. Saat Görünümü</h2>
+<p>Saat Görünümü isteğe bağlıdır. Açıldığında kilit ekranında yalnızca çalışan bir saat gösterilir.</p>
+<ul>
+<li>Saate dokunmak Sahte Kasa'yı açar.</li>
+<li>Saate basılı tutmak şifre alanını açar. Gerçek Kasa yine yalnızca Gerçek Kasa şifresiyle açılır.</li>
+<li>Saat Görünümü şifre göstermez ve kurtarma yöntemi değildir.</li>
+</ul>
+<p>1.0 sürümündeki gizli saat kodu 1.1 sürümünde kaldırılmıştır. 1.0 kullanıyorsanız bu kod yalnızca Sahte Kasa'yı açar.</p>
+<h2>7. Kamera, Fotoğraflar ve Mikrofon</h2>
+<p>KinetiLock aşağıdaki sistem izinlerini yalnızca ilgili özelliği kullandığınızda talep edebilir:</p>
+<p>Kamera:<br>
+Uygulama içinden fotoğraf veya video oluşturmak ve Ortak Kasa kodlarını okutmak için.</p>
+<p>Fotoğraf Kitaplığı:<br>
+Seçtiğiniz fotoğraf ve videoları kasaya aktarmak, dışa aktarmayı seçtiklerinizi kitaplığınıza kaydetmek ve isterseniz kasaya aktardıklarınızın asıllarını kitaplıktan silmek için. Asıllar yalnızca siz istediğinizde silinir ve iOS ayrıca onayınızı ister.</p>
+<p>Mikrofon:<br>
+Sesli not veya video kaydı için.</p>
+<p>Face ID:<br>
+Yerel biyometrik doğrulama için.</p>
+<p>Bu izinlerle erişilen içerik geliştiricinin sunucularına gönderilmez.</p>
+<h2>8. Share Extension</h2>
+<p>KinetiLock, iOS paylaşım menüsünden desteklenen içerikleri uygulamaya aktarmanızı sağlayan bir Share Extension içerebilir.</p>
+<p>Paylaşılan içerik cihaz üzerinde güvenli bir geçici alana alınır ve KinetiLock tarafından işlenir.</p>
+<p>Share Extension'a Gerçek Kasa şifresi veya Gerçek Kasa şifreleme anahtarı verilmez.</p>
+<h2>9. Güvenlik Geçmişi</h2>
+<p>KinetiLock bazı güvenlikle ilgili olayları cihaz üzerinde yerel olarak kaydedebilir.</p>
+<p>Bu geçmiş yalnızca uygulamanın yerel kullanımına yöneliktir ve KinetiLock sunucularına gönderilmez.</p>
+<p>Şifreler, şifreleme anahtarları ve kasa içeriği Güvenlik Geçmişi'ne kaydedilmez.</p>
+<h2>10. Şifreli Yedekleme ve Geri Yükleme</h2>
+<p>KinetiLock, kullanıcı tarafından oluşturulan şifreli yedek dosyalarını destekleyebilir.</p>
+<p>Yedekler Gerçek Kasa şifrenizle veya isterseniz belirlediğiniz ayrı bir parolayla korunur. Sahte şifre yedekte kullanılmaz. Gerçek Kasa şifrenizi sonradan değiştirirseniz eski yedekler, oluşturuldukları andaki şifreyle açılır.</p>
+<p>Yedeği koruyan şifre veya parola:</p>
+<ul>
+<li>KinetiLock tarafından bilinmez.</li>
+<li>Geliştirici tarafından kurtarılamaz.</li>
+<li>Unutulursa şifreli yedek geri yüklenemez.</li>
+</ul>
+<p>Kullanıcının uygulama dışına aktardığı yedek dosyalarının saklanması ve korunması kullanıcının sorumluluğundadır.</p>
+<h2>11. Geçici Dosyalar</h2>
+<p>Bazı medya önizleme, ses oynatma, video oynatma veya sistem önizleme işlemleri sırasında cihaz üzerinde geçici dosyalar oluşturulabilir.</p>
+<p>Bu dosyalar geçici dizinlerde tutulur, uygun iOS dosya koruması uygulanır ve kullanım sonrasında temizlenir.</p>
+<h2>12. Apple StoreKit ve Satın Almalar</h2>
+<p>KinetiLock Premium satın almaları Apple App Store ve StoreKit üzerinden gerçekleştirilir.</p>
+<p>KinetiLock geliştiricisi ödeme kartı bilgilerinizi doğrudan almaz veya saklamaz.</p>
+<p>Satın alma ve abonelik işlemlerinde Apple kendi gizlilik politikaları kapsamında bazı bilgileri işleyebilir.</p>
+<h2>13. Ücretsiz ve Premium Kullanım</h2>
+<p>KinetiLock ücretsiz kullanım kapsamında sınırlı sayıda Gerçek Kasa öğesi oluşturulmasına izin verebilir.</p>
+<p>Ücretsiz kullanımda Gerçek Kasa'ya toplam 50 öğe eklenebilir. Bu sınır 1.0 sürümünde 10 öğedir. Ortak Kasa'ya toplam 5 fotoğraf ücretsiz eklenebilir.</p>
+<p>Premium seçenekleri aşağıdakileri içerebilir:</p>
+<ul>
+<li>Aylık abonelik</li>
+<li>Yıllık abonelik</li>
+<li>Tek seferlik Ömür Boyu satın alma</li>
+</ul>
+<p>Premium aboneliğin sona ermesi mevcut kullanıcı içeriğini otomatik olarak silmez.</p>
+<p>Premium'a özel yeni içerik oluşturma veya belirli gelişmiş özellikler aboneliğin durumuna göre sınırlandırılabilir.</p>
+<h2>14. Takip ve Reklam</h2>
+<p>KinetiLock:</p>
+<ul>
+<li>App Tracking Transparency kapsamında kullanıcı takibi yapmaz.</li>
+<li>Üçüncü taraf reklam ağı kullanmaz.</li>
+<li>Reklam kimliği üzerinden kullanıcı profili oluşturmaz.</li>
+<li>Kişisel verilerinizi reklam amacıyla satmaz.</li>
+</ul>
+<h2>15. Çocukların Gizliliği</h2>
+<p>KinetiLock bilinçli olarak çocuklardan kişisel veri toplamak üzere tasarlanmamıştır.</p>
+<p>Uygulamanın kullanımında App Store'da belirtilen yaş derecelendirmesi ve yerel mevzuat dikkate alınmalıdır.</p>
+<h2>16. Saklama Süresi ve Veri Silme</h2>
+<p>Kasa içeriği siz silene kadar cihazınızda kalır.</p>
+<p>Kendini Silen Öğeler özelliğini açarsanız, o andan sonra eklediğiniz kasa öğeleri seçtiğiniz süre (24 saat, 7 gün veya 30 gün) dolduktan sonra kalıcı olarak silinir. Önceden eklenmiş öğeler etkilenmez.</p>
+<p>KinetiLock'un Tam Sıfırlama özelliği kullanıldığında uygulamanın kendi sandbox alanındaki yerel kasa verileri, ilgili anahtarlar, uygulama ayarları ve güvenlik geçmişi silinebilir.</p>
+<p>Kullanıcının daha önce uygulama dışına aktardığı yedek dosyalar otomatik olarak silinmez.</p>
+<h2>17. KVKK ve GDPR</h2>
+<p>Uygulama e-posta adresinizi istemez ve toplamaz. Bize kendiniz yazarsanız adresiniz ve yazdıklarınız yalnızca size yanıt vermek için kullanılır. Yazışmanızın silinmesini istediğiniz zaman talep edebilirsiniz.</p>
+<p>Bu sayfa GitHub Pages üzerinde yayımlanır. Sayfayı açtığınızda GitHub, IP adresi gibi teknik bağlantı bilgilerini kendi gizlilik politikası kapsamında işleyebilir. Kasa içeriğiniz bu bağlantıda yer almaz.</p>
+<p>KinetiLock'un temel kasa özellikleri cihaz üzerinde çalışır ve geliştiriciye kasa içeriği aktarılmaz.</p>
+<p>Geçerli olduğu ölçüde kullanıcılar 6698 sayılı Kişisel Verilerin Korunması Kanunu ve Avrupa Birliği Genel Veri Koruma Tüzüğü kapsamındaki haklarıyla ilgili olarak geliştiriciyle iletişime geçebilir.</p>
+<h2>18. Değişiklikler</h2>
+<p>Bu Gizlilik Politikası uygulamanın özellikleri veya hukuki gereklilikler değiştiğinde güncellenebilir.</p>
+<p>Güncel sürüm bu sayfada yayımlanır.</p>
+<h2>19. İletişim</h2>
+<p>Gizlilik veya KinetiLock hakkında sorularınız için:</p>
+<p>Berkay DASTAN<br>
+E-posta: <a href="mailto:dastanberkay@gmail.com">dastanberkay@gmail.com</a><br>
+Destek: <a href="https://berkaydastan.github.io/KinetiLock/support.html">https://berkaydastan.github.io/KinetiLock/support.html</a></p>
+<footer>© 2026 Berkay DASTAN — KinetiLock</footer>
+</main>
+</div>
+</body>
+</html>
